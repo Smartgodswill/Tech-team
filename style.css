@@ -1,22 +1,20 @@
-/* RESET */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* BASE */
+
 body {
   font-family: Arial, sans-serif;
-  background-color: #ffffff;
-  color: #6a1b9a; /* purple text */
+  background-color: #ffffff; 
+  color: #000000;
   line-height: 1.6;
 }
 
-/* HEADER */
 header {
-  background-color: #6a1b9a;
-  color: #ffffff;
+  background-color: #000000;
+  color: #ffffff; 
   text-align: center;
   padding: 2rem 1rem;
 }
@@ -25,44 +23,39 @@ header h1 {
   font-size: 2.5rem;
 }
 
-/* MAIN */
 main {
   max-width: 800px;
   margin: 2rem auto;
   padding: 0 1rem;
 }
 
-/* SECTIONS */
 section {
   margin-bottom: 2rem;
   padding: 1.5rem;
   background-color: #ffffff;
-  border: 2px solid #6a1b9a;
+  border: 2px solid #000000;
   border-radius: 8px;
 }
 
-/* HEADINGS */
 h2 {
   margin-bottom: 1rem;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #6a1b9a;
+  border-bottom: 2px solid #000000;
+  color: #000000;
 }
 
-/* LIST */
 ul {
   padding-left: 1.5rem;
 }
 
-/* FOOTER */
 footer {
-  background-color: #6a1b9a;
-  color: #ffffff;
+  background-color: #000000; 
+  color: #ffffff; 
   text-align: center;
   padding: 1rem;
   margin-top: 2rem;
 }
 
-/* MOBILE */
 @media (max-width: 600px) {
   header h1 {
     font-size: 2rem;
